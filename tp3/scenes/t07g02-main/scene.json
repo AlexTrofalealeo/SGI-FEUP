@@ -1,0 +1,3100 @@
+{
+    "yasf": {
+        "globals": {
+            "background": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0
+            },
+            "ambient": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "intensity": 0.4
+            },
+            "fog": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "near": 500.0,
+                "far": 1300.0
+            },
+            "skybox": {
+                "size": {"x": 1400, "y": 700, "z": 940},
+                "center": {"x": 0, "y": 349.5, "z": 0},
+                "emissive": {"r": 1.0, "g": 1.0, "b": 1.0},
+                "intensity": 0.0,
+                "front": "scenes/t07g02-main/textures/ceu.jpeg",
+                "back": "scenes/t07g02-main/textures/ceu.jpeg",
+                "up": "scenes/t07g02-main/textures/ceu.jpeg",
+                "down": "scenes/t07g02-main/textures/relva.png",
+                "left": "scenes/t07g02-main/textures/ceu.jpeg",
+                "right": "scenes/t07g02-main/textures/ceu.jpeg" 
+            }
+        },
+        "textures": {
+            "galeno_face_texture": {
+                "filepath": "scenes/t07g02-main/textures/galeno.png"
+            },
+            "galeno_shirt_texture": {
+                "filepath": "scenes/t07g02-main/textures/shirt.png"
+            },
+            "bosingwa_face_texture": {
+                "filepath": "scenes/t07g02-main/textures/bosingwa.png"
+            },
+            "bosingwa_shirt_texture": {
+                "filepath": "scenes/t07g02-main/textures/bosingwa_shirt.png"
+            },
+            "maxi_face_texture": {
+                "filepath": "scenes/t07g02-main/textures/maxi.png"
+            },
+            "maxi_shirt_texture": {
+                "filepath": "scenes/t07g02-main/textures/maxi_shirt.png"
+            },
+            "pedro_face_texture": {
+                "filepath": "scenes/t07g02-main/textures/pedro.png"
+            },
+            "pedro_shirt_texture": {
+                "filepath": "scenes/t07g02-main/textures/pedro_shirt.png"
+            },
+            "alex_face_texture": {
+                "filepath": "scenes/t07g02-main/textures/alex_face.png"
+            },
+            "alex_shirt_texture": {
+                "filepath": "scenes/t07g02-main/textures/alex_shirt.png"
+            },
+            "clock_texture": {
+                "filepath": "scenes/t07g02-main/textures/clock.png"
+            },
+            "eye_texture": {
+                "filepath": "scenes/t07g02-main/textures/untouchable.png"
+            },
+            "freeze_texture": {
+                "filepath": "scenes/t07g02-main/textures/freeze.jpg"
+            },
+            "land_texture": {
+                "filepath": "scenes/t07g02-main/textures/relva.png"
+            }
+        },
+        "materials": {
+            "skin_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 0.8,
+                    "b": 0.6
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 0,
+                "textureref": "galeno_face_texture",
+                "texlength_s": 2,
+                "texlength_t": 1,
+                "twosided": false
+            },
+            "shirt_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30,
+                "transparent": false,
+                "opacity": 1.0,
+                "textureref": "galeno_shirt_texture",
+                "texlength_s": 2,
+                "texlength_t": 1
+            },
+            "bosingwa_shirt_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30,
+                "transparent": false,
+                "opacity": 1.0,
+                "textureref": "bosingwa_shirt_texture",
+                "texlength_s": 2,
+                "texlength_t": 1
+            },
+            "maxi_shirt_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30,
+                "transparent": false,
+                "opacity": 1.0,
+                "textureref": "maxi_shirt_texture",
+                "texlength_s": 2,
+                "texlength_t": 1
+            },
+            "pedro_shirt_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30,
+                "transparent": false,
+                "opacity": 1.0,
+                "textureref": "pedro_shirt_texture",
+                "texlength_s": 2,
+                "texlength_t": 1
+            },
+            "alex_shirt_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30,
+                "transparent": false,
+                "opacity": 1.0,
+                "textureref": "alex_shirt_texture",
+                "texlength_s": 2,
+                "texlength_t": 1
+            },
+            "hand_material": {
+                "color": {
+                    "r": 0.5,
+                    "g": 0.2,
+                    "b": 0.1
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30,
+                "transparent": false,
+                "opacity": 1.0
+            },
+            "white_hand_material": {
+                "color": {
+                    "r": 0.935,
+                    "g": 0.554,
+                    "b": 0.314
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30,
+                "transparent": false,
+                "opacity": 1.0,
+                "twosided":true
+            },
+            "pants_material": {
+                "color": {
+                    "r": 0.2,
+                    "g": 0.2,
+                    "b": 0.2
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.2,
+                    "g": 0.2,
+                    "b": 0.2
+                },
+                "shininess": 10,
+                "transparent": false,
+                "opacity": 1.0
+            },
+            "basket_material": {
+                "color": {
+                    "r": 0.55,
+                    "g": 0.28,
+                    "b": 0.08
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30,
+                "twosided": true
+            },
+            "balloon_material": {
+                "color": {
+                    "r": 0.2,
+                    "g": 0.2,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30
+            },
+            "bosingwa_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 0.8,
+                    "b": 0.6
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 0,
+                "textureref": "bosingwa_face_texture",
+                "texlength_s": 2,
+                "texlength_t": 1,
+                "twosided": false
+            },
+            "maxi_material": {
+                "color": {
+                    "r": 0.976,
+                    "g": 0.690,
+                    "b": 0.494
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 0,
+                "textureref": "maxi_face_texture",
+                "texlength_s": 2,
+                "texlength_t": 1,
+                "twosided": false
+            },
+            "pedro_material": {
+                "color": {
+                    "r": 0.976,
+                    "g": 0.690,
+                    "b": 0.494
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 0,
+                "textureref": "pedro_face_texture",
+                "texlength_s": 2,
+                "texlength_t": 1,
+                "twosided": false
+            },
+            "alex_material": {
+                "color": {
+                    "r": 0.976,
+                    "g": 0.690,
+                    "b": 0.494
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 0,
+                "textureref": "alex_face_texture",
+                "texlength_s": 2,
+                "texlength_t": 1,
+                "twosided": false
+            },
+            "eye_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.2,
+                    "g": 0.2,
+                    "b": 0.2
+                },
+                "shininess": 30,
+                "textureref": "eye_texture",
+                "texlength_s": 1,
+                "texlength_t": 1,
+                "twosided": true
+            },
+            "clock_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.2,
+                    "g": 0.2,
+                    "b": 0.2
+                },
+                "shininess": 30,
+                "textureref": "clock_texture",
+                "texlength_s": 1,
+                "texlength_t": 1,
+                "twosided": true
+            },
+            "freeze_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.2,
+                    "g": 0.2,
+                    "b": 0.2
+                },
+                "shininess": 30,
+                "textureref": "freeze_texture",
+                "texlength_s": 1,
+                "texlength_t": 1,
+                "twosided": true
+            },
+            "speed_material": {
+                "color": {
+                    "r": 0.2,
+                    "g": 1.0,
+                    "b": 0.4
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 20,
+                "twosided": true
+            },
+            "black_material": {
+                "color": {
+                    "r": 0.4,
+                    "g": 0.4,
+                    "b": 0.4
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.1,
+                    "g": 0.1,
+                    "b": 0.1
+                },
+                "shininess": 90,
+                "twosided":true
+            },
+            "yellow_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 0.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.3,
+                    "g": 0.3,
+                    "b": 0.0
+                },
+                "shininess": 20
+            },
+            "land_material": {
+                "color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0
+                },
+                "emissive": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "specular": {
+                    "r": 0.0,
+                    "g": 0.0,
+                    "b": 0.0
+                },
+                "shininess": 30,
+                "textureref": "land_texture",
+                "texlength_s": 1,
+                "texlength_t": 1,
+                "twosided": true
+            }
+        },
+        "cameras": {
+            "initial": "first_person",
+            "first_person": {
+                "type": "perspective",
+                "angle": 80,
+                "near": 0.1,
+                "far": 1000,
+                "location": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "target": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "third_person": {
+                "type": "perspective",
+                "angle": 90,
+                "near": 0.1,
+                "far": 1500,
+                "location": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "target": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "top": {
+                "type": "perspective",
+                "angle": 60,
+                "near": 0.1,
+                "far": 1500,
+                "location": {
+                    "x": 0,
+                    "y": 350,
+                    "z": 0
+                },
+                "target": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "developer": {
+                "type": "perspective",
+                "angle": 60,
+                "near": 0.1,
+                "far": 1000,
+                "location": {
+                    "x": 40,
+                    "y": 5,
+                    "z": 20
+                },
+                "target": {
+                    "x": 70,
+                    "y": 5,
+                    "z": 0
+                }
+            },
+            "menu": {
+                "type": "perspective",
+                "angle": 60,
+                "near": 0.1,
+                "far": 1000,
+                "location": {
+                    "x": 0,
+                    "y": 0,
+                    "z": -25
+                },
+                "target": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "stand": {
+                "type": "perspective",
+                "angle": 60,
+                "near": 0.1,
+                "far": 1000,
+                "location": {
+                    "x": 88,
+                    "y": 6,
+                    "z": 0
+                },
+                "target": {
+                    "x": 100,
+                    "y": 6,
+                    "z": 0
+                }
+            }
+        },
+        "graph": {
+            "rootid": "scene",
+            "scene": {
+                "type": "node",
+                "children": {
+                    "nodesList": [
+                        "galeno_balloon",
+                        "bosingwa_balloon",
+                        "maxi_balloon",
+                        "pp_balloon",
+                        "alex_balloon",
+                        "track",
+                        "speed",
+                        "delay",
+                        "untouchable",
+                        "freeze",
+                        "wall1",
+                        "wall2",
+                        "wall3",
+                        "tower",
+                        "bird",
+                        "stand1",
+                        "stand2",
+                        "stand3",
+                        "stand4",
+                        "stand5",
+                        "land1",
+                        "land2",
+                        "land3",
+                        "land4"
+                    ],
+                    "point_light": {
+                        "type": "pointlight",
+                        "enabled": true,
+                        "color": {
+                            "r": 1.0,
+                            "g": 1.0,
+                            "b": 1.0
+                        },
+                        "intensity": 50.0,
+                        "distance": 150,
+                        "decay": 1.0,
+                        "castshadow": true,
+                        "position": {
+                            "x": 0.0,
+                            "y": 40.00,
+                            "z": 0.0
+                        }
+                    },
+                    "spot_light": {
+                        "type": "spotlight",
+                        "enabled": true,
+                        "color": {
+                            "r": 0.0,
+                            "g": 0.0,
+                            "b": 0.8
+                        },
+                        "target": {
+                            "x": 100.0,
+                            "y": 0.0,
+                            "z": 16.0
+                        }, 		
+                        "angle": 90.0,
+                        "intensity": 20.0,
+                        "distance": 40,
+                        "decay": 0.5,
+                        "penumbra": 1.0,
+                        "castshadow": true,
+                        "position": {
+                            "x": 100.0,
+                            "y": 30.0,
+                            "z": 16.0
+                        }
+                    }
+                }
+            },
+            "track": {
+                "type": "track",
+                "receiveshadows": true,
+                "controlpoints": [
+                    {"x": 50.0, "y": 0, "z": 0.0},
+                    {"x": 50.0, "y": 0, "z": -40.0},
+                    {"x": 50.0, "y": 0, "z": -50.0},
+                    {"x": 300.0, "y": 0, "z": -50.0},
+                    {"x": 300.0, "y": 0, "z": -100.0},
+                    {"x": 250.0, "y": 0, "z": -100.0},
+                    {"x": 250.0, "y": 0, "z": -150.0},
+                    {"x": 0.0, "y": 0, "z": -160.0},
+                    {"x": -200.0, "y": 0, "z": -150.0},
+                    {"x": -200.0, "y": 0, "z": -90.0},
+                    {"x": -100.0, "y": 0, "z": -90.0},
+                    {"x": -100.0, "y": 0, "z": -10.0},
+                    {"x": -150.0, "y": 0, "z": -10.0},
+                    {"x": -150.0, "y": 0, "z": 60.0},
+                    {"x": -240.0, "y": 0, "z": 60.0},
+                    {"x": -240.0, "y": 0, "z": 120.0},
+                    {"x": -60.0, "y": 0, "z": 120.0},
+                    {"x": -60.0, "y": 0, "z": 150.0},
+                    {"x": 100.0, "y": 0, "z": 150.0},
+                    {"x": 100.0, "y": 0, "z": 100.0},
+                    {"x": 50.0, "y": 0, "z": 100.0},
+                    {"x": 50.0, "y": 0, "z": 40.0}
+                ]
+            },
+            "galeno_balloon": {
+                "type": "balloon",
+                "route": "galeno_route",
+                "children": {
+                    "lodsList": [
+                        "galeno_balloon_lod"
+                    ]
+                }
+            },
+            "galeno_balloon_lod": {
+                "type": "lod",
+                "lodNodes": [
+                    {
+                        "nodeId": "galeno_balloon_representation",
+                        "mindist": 0
+                    },
+                    {
+                        "nodeId": "galeno_balloon_billboard",
+                        "mindist": 250
+                    }
+                ]
+            },
+            "galeno_balloon_representation": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "galeno",
+                        "balloon"
+                    ]
+                }
+            },
+            "balloon": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "castshadows": true,
+                "children": {
+                    "nodesList": [
+                        "basket",
+                        "sphere",
+                        "top_rope",
+                        "basket_rope",
+                        "left_back_rope",
+                        "right_back_rope",
+                        "left_front_rope",
+                        "right_front_rope"
+                    ]
+                }
+            },
+            "basket":{
+                "type":"node",
+                "castshadows": true,
+                "receiveshadows": true,
+                "materialref": {
+                    "materialId": "basket_material"
+                },
+                "children":{
+                    "nodesList": [
+                        "basket_border",
+                        "basket_floor"
+                    ]
+                }
+            },
+            "basket_border":{
+                "type":"node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 1.5,
+                            "z": 0.0
+                        }
+                    }   
+                ],
+                "castshadows": true,
+                "receiveshadows": true,
+                "children":{
+                    "cylinderPrim":{
+                        "type":"cylinder",
+                        "base" : 1.5,
+                        "top" : 2,
+                        "height" : 3.0,
+                        "slices" : 32,
+                        "stacks" : 32,
+                        "capsclose":false
+                    }
+                }
+            },
+            "basket_floor": {
+                "type": "node",
+                "children": {
+                    "cylinderPrim":{
+                        "type":"cylinder",
+                        "base" : 1.5,
+                        "top" : 1.5,
+                        "height" : 0.01,
+                        "slices" : 32,
+                        "stacks" : 32,
+                        "capsclose":true
+                    }
+                }
+            },
+            "sphere": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 10.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "castshadows": true,
+                "materialref": {
+                    "materialId": "balloon_material"
+                },
+                "children": {
+                    "sphere_prim": {
+                        "type": "sphere",
+                        "radius": 3.0,
+                        "slices": 32,
+                        "stacks": 32
+                    }
+                }
+            },
+            "top_rope": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 12.63,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "castshadows": true,
+                "receiveshadows": true,
+                "materialref": {
+                    "materialId": "basket_material"
+                },
+                "children": {
+                    "curve": {
+                        "type": "curve",
+                        "controlpoints": [
+                            {"x": -1.5, "y": 0, "z": 0},
+                            {"x": -1.06066, "y": 0, "z": -1.06066},
+                            {"x": 0.0, "y": 0.0, "z": -1.5},
+                            {"x": 1.06066, "y": 0, "z": -1.06066},
+                            {"x": 1.5, "y": 0, "z": 0},
+                            {"x": 1.06066, "y": 0, "z": 1.06066},
+                            {"x": 0.0, "y": 0, "z": 1.5},
+                            {"x": -1.06066, "y": 0, "z": 1.06066}
+                        ],
+                        "numpoints": 100,
+                        "isclosed": true
+                    }
+                }
+            },
+            "basket_rope": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "castshadows": true,
+                "receiveshadows": true,
+                "materialref": {
+                    "materialId": "basket_material"
+                },
+                "children": {
+                    "curve": {
+                        "type": "curve",
+                        "controlpoints": [
+                            {"x": -2.0, "y": 2.8, "z": 0},
+                            {"x": -1.4, "y": 2.8, "z": -1.4},
+                            {"x": 0.0, "y": 2.8, "z": -2.0},
+                            {"x": 1.4, "y": 2.8, "z": -1.4},
+                            {"x": 2.0, "y": 2.8, "z": 0},
+                            {"x": 1.4, "y": 2.8, "z": 1.4},
+                            {"x": 0.0, "y": 2.8, "z": 2.0},
+                            {"x": -1.4, "y": 2.8, "z": 1.4}
+                        ],
+                        "numpoints": 100,
+                        "isclosed": true
+                    }
+                }
+            },
+            "left_back_rope":{
+                "type":"node",
+                "transforms": [
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 180.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children":{
+                    "nodesList": [
+                        "side_rope"
+                    ]
+                }
+            },
+            "right_back_rope":{
+                "type":"node",
+                "transforms": [
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children":{
+                    "nodesList": [
+                        "side_rope"
+                    ]
+                }
+            },
+            "left_front_rope":{
+                "type":"node",
+                "transforms": [
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children":{
+                    "nodesList": [
+                        "side_rope"
+                    ]
+                }
+            },
+            "right_front_rope":{
+                "type":"node",
+                "children":{
+                    "nodesList": [
+                        "side_rope"
+                    ]
+                }
+            },
+            "side_rope": {
+                "type": "node",
+                "castshadows": true,
+                "receiveshadows": true,
+                "materialref": {
+                    "materialId": "basket_material"
+                },
+                "children": {
+                    "curve": {
+                        "type": "curve",
+                        "controlpoints": [
+                            {"x": -1.4, "y": 2.8, "z": -1.4},
+                            {"x": -2.14, "y": 10, "z": -2.14},
+                            {"x": -1.73, "y": 11.8, "z": -1.73},
+                            {"x": -1.06, "y": 12.63, "z": -1.06}
+                        ]
+                    }
+                }
+            },
+            "galeno": {
+                "type": "node",
+                "castshadows": true,
+                "children": {
+                    "nodesList": [
+                        "galeno_head",
+                        "galeno_body",
+                        "galeno_legs",
+                        "galeno_hands"
+                    ]
+                }
+            },
+            "galeno_head": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 5.1,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "skin_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.6,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "galeno_body": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 2.5,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 0.8,
+                            "y": 2,
+                            "z": 0.8
+                        }
+                    }
+                    ,
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "shirt_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 1,
+                        "slices": 32,
+                        "stacks": 16,
+                        "thetastart": 0,
+                        "thetalength": 90
+                    }
+                }
+            },
+            "bosingwa_body": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 2.5,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 0.8,
+                            "y": 2,
+                            "z": 0.8
+                        }
+                    }
+                    ,
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "bosingwa_shirt_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 1,
+                        "slices": 32,
+                        "stacks": 16,
+                        "thetastart": 0,
+                        "thetalength": 90
+                    }
+                }
+            },
+            "maxi_body": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 2.5,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 0.8,
+                            "y": 2,
+                            "z": 0.8
+                        }
+                    }
+                    ,
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "maxi_shirt_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 1,
+                        "slices": 32,
+                        "stacks": 16,
+                        "thetastart": 0,
+                        "thetalength": 90
+                    }
+                }
+            },
+            "pedro_body": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 2.5,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 0.8,
+                            "y": 2,
+                            "z": 0.8
+                        }
+                    }
+                    ,
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "pedro_shirt_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 1,
+                        "slices": 32,
+                        "stacks": 16,
+                        "thetastart": 0,
+                        "thetalength": 90
+                    }
+                }
+            },
+            "alex_body": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 2.5,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 0.8,
+                            "y": 2,
+                            "z": 0.8
+                        }
+                    }
+                    ,
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "alex_shirt_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 1,
+                        "slices": 32,
+                        "stacks": 16,
+                        "thetastart": 0,
+                        "thetalength": 90
+                    }
+                }
+            },
+            "galeno_legs": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "pants_material"
+                },
+                "children": {
+                    "nodesList": [
+                        "galeno_left_leg",
+                        "galeno_right_leg",
+                        "galeno_bottom",
+                        "galeno_shoes"
+                    ]
+                }
+            },
+            "galeno_bottom": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 2.5,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 0.8,
+                            "y": 0.8,
+                            "z": 0.8
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 180
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 1,
+                        "slices": 32,
+                        "stacks": 16,
+                        "thetastart": 0,
+                        "thetalength": 90
+                    }
+                }
+            },
+            "galeno_left_leg": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": -0.3,
+                            "y": 1.1,
+                            "z": 0
+                        }
+                    }
+                ],
+                "children": {
+                    "cylinder": {
+                        "type": "cylinder",
+                        "base": 0.2,
+                        "top": 0.2,
+                        "height": 1.6,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "galeno_right_leg": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.3,
+                            "y": 1.1,
+                            "z": 0
+                        }
+                    }
+                ],
+                "children": {
+                    "cylinder": {
+                        "type": "cylinder",
+                        "base": 0.2,
+                        "top": 0.2,
+                        "height": 1.6,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "galeno_shoes": {
+                "type": "node",
+                "children": {
+                    "nodesList": [
+                        "galeno_left_shoe",
+                        "galeno_right_shoe"
+                    ]
+                }
+            },
+            "galeno_left_shoe": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": -0.3,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.35,
+                        "slices": 32,
+                        "stacks": 16,
+                        "thetastart": 0,
+                        "thetalength": 90
+                    }
+                }
+            },
+            "galeno_right_shoe": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.3,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.35,
+                        "slices": 32,
+                        "stacks": 16,
+                        "thetastart": 0,
+                        "thetalength": 90
+                    }
+                }
+            },
+            "galeno_hands": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "hand_material"
+                },
+                "children": {
+                    "nodesList": [
+                        "galeno_left_hand",
+                        "galeno_right_hand"
+                    ]
+                }
+            },
+            "galeno_left_hand": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": -1.0,
+                            "y": 3.0,
+                            "z": 0.4
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.25,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "galeno_right_hand": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 1.0,
+                            "y": 3.0,
+                            "z": 0.4
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.25,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "galeno_balloon_billboard": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 90.0,
+                            "y": 180.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "skin_material"
+                },
+                "children": {
+                    "circle": {
+                        "type": "circle",
+                        "radius": 3.0,
+                        "slices": 32
+                    }
+                }
+            },
+            "bosingwa_balloon": {
+                "type": "balloon",
+                "route": "galeno_route",
+                "children": {
+                    "lodsList": [
+                        "bosingwa_balloon_lod"
+                    ]
+                }
+            },
+            "bosingwa_balloon_lod": {
+                "type": "lod",
+                "lodNodes": [
+                    {
+                        "nodeId": "bosingwa_balloon_representation",
+                        "mindist": 0
+                    },
+                    {
+                        "nodeId": "bosingwa_balloon_billboard",
+                        "mindist": 250
+                    }
+                ]
+            },
+            "bosingwa_balloon_representation": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "bosingwa",
+                        "balloon"
+                    ]
+                }
+            },
+            "bosingwa": {
+                "type": "node",
+                "castshadows": true,
+                "children": {
+                    "nodesList": [
+                        "bosingwa_head",
+                        "bosingwa_body",
+                        "galeno_legs",
+                        "galeno_hands"
+                    ]
+                }
+            },
+            "bosingwa_head": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 5.1,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "bosingwa_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.6,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "bosingwa_balloon_billboard": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 90.0,
+                            "y": 180.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "bosingwa_material"
+                },
+                "children": {
+                    "circle": {
+                        "type": "circle",
+                        "radius": 3.0,
+                        "slices": 32
+                    }
+                }
+            },
+            "maxi_balloon": {
+                "type": "balloon",
+                "route": "galeno_route",
+                "children": {
+                    "lodsList": [
+                        "maxi_balloon_lod"
+                    ]
+                }
+            },
+            "maxi_balloon_lod": {
+                "type": "lod",
+                "lodNodes": [
+                    {
+                        "nodeId": "maxi_balloon_representation",
+                        "mindist": 0
+                    },
+                    {
+                        "nodeId": "maxi_balloon_billboard",
+                        "mindist": 250
+                    }
+                ]
+            },
+            "maxi_balloon_representation": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "maxi",
+                        "balloon"
+                    ]
+                }
+            },
+            "maxi": {
+                "type": "node",
+                "castshadows": true,
+                "children": {
+                    "nodesList": [
+                        "maxi_head",
+                        "maxi_body",
+                        "galeno_legs",
+                        "maxi_hands"
+                    ]
+                }
+            },
+            "maxi_head": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 5.1,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "maxi_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.6,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "maxi_balloon_billboard": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 90.0,
+                            "y": 180.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "maxi_material"
+                },
+                "children": {
+                    "circle": {
+                        "type": "circle",
+                        "radius": 3.0,
+                        "slices": 32
+                    }
+                }
+            },
+            "pp_balloon": {
+                "type": "balloon",
+                "route": "galeno_route",
+                "children": {
+                    "lodsList": [
+                        "pp_balloon_lod"
+                    ]
+                }
+            },
+            "pp_balloon_lod": {
+                "type": "lod",
+                "lodNodes": [
+                    {
+                        "nodeId": "pp_balloon_representation",
+                        "mindist": 0
+                    },
+                    {
+                        "nodeId": "pp_balloon_billboard",
+                        "mindist": 250
+                    }
+                ]
+            },
+            "pp_balloon_representation": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "pp",
+                        "balloon"
+                    ]
+                }
+            },
+            "pp": {
+                "type": "node",
+                "castshadows": true,
+                "children": {
+                    "nodesList": [
+                        "pp_head",
+                        "pedro_body",
+                        "galeno_legs",
+                        "maxi_hands"
+                    ]
+                }
+            },
+            "pp_head": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 5.1,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "pedro_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.6,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "pp_balloon_billboard": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 90.0,
+                            "y": 180.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "pedro_material"
+                },
+                "children": {
+                    "circle": {
+                        "type": "circle",
+                        "radius": 3.0,
+                        "slices": 32
+                    }
+                }
+            },
+            "alex_balloon": {
+                "type": "balloon",
+                "route": "galeno_route",
+                "children": {
+                    "lodsList": [
+                        "alex_balloon_lod"
+                    ]
+                }
+            },
+            "alex_balloon_lod": {
+                "type": "lod",
+                "lodNodes": [
+                    {
+                        "nodeId": "alex_balloon_representation",
+                        "mindist": 0
+                    },
+                    {
+                        "nodeId": "alex_balloon_billboard",
+                        "mindist": 250
+                    }
+                ]
+            },
+            "alex_balloon_representation": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "alex",
+                        "balloon"
+                    ]
+                }
+            },
+            "alex": {
+                "type": "node",
+                "castshadows": true,
+                "children": {
+                    "nodesList": [
+                        "alex_head",
+                        "alex_body",
+                        "galeno_legs",
+                        "maxi_hands"
+                    ]
+                }
+            },
+            "alex_head": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0,
+                            "y": 5.1,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": -90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "alex_material"
+                },
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.6,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "alex_balloon_billboard": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.05,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 1.2,
+                            "z": 1
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 90.0,
+                            "y": 180.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "alex_material"
+                },
+                "children": {
+                    "circle": {
+                        "type": "circle",
+                        "radius": 3.0,
+                        "slices": 32
+                    }
+                }
+            },
+            "maxi_hands": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "white_hand_material"
+                },
+                "children": {
+                    "nodesList": [
+                        "maxi_left_hand",
+                        "maxi_right_hand"
+                    ]
+                }
+            },
+            "maxi_left_hand": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": -1.0,
+                            "y": 3.0,
+                            "z": 0.4
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.25,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "maxi_right_hand": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 1.0,
+                            "y": 3.0,
+                            "z": 0.4
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.25,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "galeno_route": {
+                "type": "route",
+                "controlpoints": [
+                    {"x": 50.0, "y": 0, "z": -50.0},
+                    {"x": 300.0, "y": 0, "z": -50.0},
+                    {"x": 300.0, "y": 0, "z": -100.0},
+                    {"x": 250.0, "y": 0, "z": -100.0},
+                    {"x": 250.0, "y": 0, "z": -150.0},
+                    {"x": 0.0, "y": 0, "z": -150.0},
+                    {"x": -200.0, "y": 0, "z": -150.0},
+                    {"x": -200.0, "y": 0, "z": -90.0},
+                    {"x": -100.0, "y": 0, "z": -90.0},
+                    {"x": -100.0, "y": 0, "z": -10.0},
+                    {"x": -150.0, "y": 0, "z": -10.0},
+                    {"x": -150.0, "y": 0, "z": 60.0},
+                    {"x": -240.0, "y": 0, "z": 60.0},
+                    {"x": -240.0, "y": 0, "z": 120.0},
+                    {"x": -60.0, "y": 0, "z": 120.0},
+                    {"x": -60.0, "y": 0, "z": 150.0},
+                    {"x": 100.0, "y": 0, "z": 150.0},
+                    {"x": 100.0, "y": 0, "z": 100.0},
+                    {"x": 50.0, "y": 0, "z": 100.0},
+                    {"x": 50.0, "y": 0, "z": 40.0}
+                ]
+            },
+            "speed": {
+                "type": "power_up",
+                "subtype": "speed",
+                "materialref": {
+                    "materialId": "speed_material"
+                },
+                "children": {
+                    "nodesList": [
+                        "speed_triangle",
+                        "speed_rectangle"
+                    ]
+                }
+            },
+            "speed_triangle": {
+                "type": "node",
+                "children": {
+                    "triangle": {
+                        "type": "triangle",
+                        "xyz1": {
+                            "x": 0.0,
+                            "y": 3.0,
+                            "z": 0.0
+                        },
+                        "xyz2": {
+                            "x": -1.0,
+                            "y": 1.0,
+                            "z": 0.0
+                        },
+                        "xyz3": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 0.0
+                        }
+                    }
+                }
+            },
+            "speed_rectangle": {
+                "type": "node",
+                "children": {
+                    "rectangle": {
+                        "type": "rectangle",
+                        "xy1": {
+                            "x": -0.50,
+                            "y": -1.0
+                         },
+                        "xy2": {
+                            "x": 0.50,
+                            "y": 1.0
+                        }
+                    }
+                }
+            },
+            "delay": {
+                "type": "power_up",
+                "subtype": "delay",
+                "materialref": {
+                    "materialId": "clock_material"
+                },
+                "children": {
+                    "nodesList": [
+                        "delay_clock"
+                    ]
+                }
+            },
+            "delay_clock": {
+                "type": "node",
+                "children": {
+                    "rectangle": {
+                        "type": "circle",
+                        "radius": 3.0,
+                        "slices": 32
+                    }
+                }
+            },
+            "untouchable": {
+                "type": "power_up",
+                "subtype": "untouchable",
+                "materialref": {
+                    "materialId": "eye_material"
+                },
+                "children": {
+                    "nodesList": [
+                        "untouchable_eye"
+                    ]
+                }
+            },
+            "untouchable_eye": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 1,
+                            "y": 0.5,
+                            "z": 1
+                        }
+                    }
+                ],
+                "children": {
+                    "circle": {
+                        "type": "circle",
+                        "radius": 2.0,
+                        "slices": 32
+                    }
+                }
+            },
+            "freeze": {
+                "type": "power_up",
+                "subtype": "freeze",
+                "materialref": {
+                    "materialId": "freeze_material"
+                },
+                "children": {
+                    "nodesList": [
+                        "freeze_clock"
+                    ]
+                }
+            },
+            "freeze_clock": {
+                "type": "node",
+                "children": {
+                    "circle": {
+                        "type": "circle",
+                        "radius": 3.0,
+                        "slices": 32
+                    }
+                }
+            },
+            "wall1": {
+                "type": "obstacle",
+                "materialref": {
+                    "materialId": "black_material"
+                },
+                "children": {
+                    "box": {
+                        "type": "box",
+                        "xyz1": {
+                            "x": -2.0,
+                            "y": 0.05,
+                            "z": -1.0
+                        },
+                        "xyz2": {
+                            "x": 2.0,
+                            "y": 12.0,
+                            "z": 1.0
+                        }
+                    }
+                }
+            },
+            "wall2": {
+                "type": "obstacle",
+                "materialref": {
+                    "materialId": "black_material"
+                },
+                "children": {
+                    "box": {
+                        "type": "box",
+                        "xyz1": {
+                            "x": -0.5,
+                            "y": 0.05,
+                            "z": -2.0
+                        },
+                        "xyz2": {
+                            "x": 0.5,
+                            "y": 12.0,
+                            "z": 2.0
+                        }
+                    }
+                }
+            },
+            "wall3": {
+                "type": "obstacle",
+                "materialref": {
+                    "materialId": "black_material"
+                },
+                "children": {
+                    "box": {
+                        "type": "box",
+                        "xyz1": {
+                            "x": -3.0,
+                            "y": 0.05,
+                            "z": -1.0
+                        },
+                        "xyz2": {
+                            "x": 3.0,
+                            "y": 14.0,
+                            "z": 1.0
+                        }
+                    }
+                }
+            },
+            "tower": {
+                "type": "obstacle",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 20.05,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "black_material"
+                },
+                "children": {
+                    "cylinderPrim":{
+                        "type":"cylinder",
+                        "base" : 3,
+                        "top" : 3,
+                        "height" : 40.0,
+                        "slices" : 32,
+                        "stacks" : 32,
+                        "capsclose":true
+                    }
+                }
+            },
+            "bird": {
+                "type": "obstacle",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 12.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "materialref": {
+                    "materialId": "white_hand_material"
+                },
+                "children": {
+                    "nodesList": [
+                        "bird_head",
+                        "bird_eye1",
+                        "bird_eye2",
+                        "bird_nose",
+                        "bird_body",
+                        "bird_left_wing",
+                        "bird_right_wing"
+                    ]
+                }
+            },
+            "bird_head": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 1.0,
+                            "y": 0.5,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 1.0,
+                        "slices": 32,
+                        "stacks": 16
+                    }
+                }
+            },
+            "bird_eye1": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "black_material"
+                },
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 1.8,
+                            "y": 1.0,
+                            "z": -0.4
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "circle",
+                        "radius": 0.1,
+                        "slices": 16
+                    }
+                }
+            },
+            "bird_eye2": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "black_material"
+                },
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 1.8,
+                            "y": 1.0,
+                            "z": 0.4
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 90.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "circle",
+                        "radius": 0.1,
+                        "slices": 16
+                    }
+                }
+            },
+            "bird_nose": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "yellow_material"
+                },
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 2.1,
+                            "y": 0.5,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": -90.0
+                        }
+                    }
+                ],
+                "children": {
+                    "cylinder": {
+                        "type": "cylinder",
+                        "base": 0.2,
+                        "top": 0.0,
+                        "height": 0.5,
+                        "slices": 16,
+                        "stacks": 16
+                    }
+                }
+            },
+            "bird_body": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 90.0,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 5,
+                            "y": 5,
+                            "z": 5
+                        }
+                    },
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": -1.0,
+                            "y": -1.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "sphere": {
+                        "type": "sphere",
+                        "radius": 0.35,
+                        "slices": 32,
+                        "stacks": 16,
+                        "thetastart": 0,
+                        "thetalength": 90
+                    }
+                }
+            },
+            "bird_left_wing": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "yellow_material"
+                },
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.5,
+                            "z": -1.6
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                        "x": -45.0,
+                        "y": 0.0,
+                        "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 3,
+                            "y": 2,
+                            "z": 2
+                        }
+                    }
+                ],
+                "children": {
+                    "cylinder":{
+                        "type": "cylinder",
+                        "base": 0.1,
+                        "top": 0.1,
+                        "height": 1.5,
+                        "slices": 16,
+                        "stacks": 16
+                    }
+                }
+            },
+            "bird_right_wing": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "yellow_material"
+                },
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.5,
+                            "z": 1.6
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 45.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 3,
+                            "y": 2,
+                            "z": 2
+                        }
+                    }
+                ],
+                "children": {
+                    "cylinder":{
+                        "type": "cylinder",
+                        "base": 0.1,
+                        "top": 0.1,
+                        "height": 1.5,
+                        "slices": 16,
+                        "stacks": 16
+                    }
+                }
+            },
+            "division": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "black_material"
+                },
+                "children": {
+                    "nodesList": [
+                        "division1",
+                        "division2",
+                        "division3",
+                        "division4"
+                    ]
+                }
+            },
+            "stand1": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "division"
+                    ]
+                }
+            },
+            "stand2": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 8.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "division"
+                    ]
+                }
+            },
+            "stand3": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 16.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "division"
+                    ]
+                }
+            },
+            "stand4": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 24.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "division"
+                    ]
+                }
+            },
+            "stand5": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 32.0
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "division"
+                    ]
+                }
+            },
+            "division1": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 104.0,
+                            "y": 5.0,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 0.0,
+                            "y": 90.0,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 8,
+                            "y": 10,
+                            "z": 2
+                        }
+                    }
+                ],
+                "children": {
+                    "rectangle": {
+                        "type": "rectangle",
+                        "xy1": {
+                            "x": -0.50,
+                            "y": -1.0
+                         },
+                        "xy2": {
+                            "x": 0.50,
+                            "y": 1.0
+                        }
+                    }
+                }
+            },
+            "division2": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 100.0,
+                            "y": 5.0,
+                            "z": -4.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 8,
+                            "y": 10,
+                            "z": 2
+                        }
+                    }
+                ],
+                "children": {
+                    "rectangle": {
+                        "type": "rectangle",
+                        "xy1": {
+                            "x": -0.50,
+                            "y": -1.0
+                         },
+                        "xy2": {
+                            "x": 0.50,
+                            "y": 1.0
+                        }
+                    }
+                }
+            },
+            "division3": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 100.0,
+                            "y": 5.0,
+                            "z": 4.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 8,
+                            "y": 10,
+                            "z": 2
+                        }
+                    }
+                ],
+                "children": {
+                    "rectangle": {
+                        "type": "rectangle",
+                        "xy1": {
+                            "x": -0.50,
+                            "y": -1.0
+                         },
+                        "xy2": {
+                            "x": 0.50,
+                            "y": 1.0
+                        }
+                    }
+                }
+            },
+            "division4": {
+                "type": "node",
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 100.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": 90.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 8,
+                            "y": 4,
+                            "z": 2
+                        }
+                    }
+                ],
+                "children": {
+                    "rectangle": {
+                        "type": "rectangle",
+                        "xy1": {
+                            "x": -0.50,
+                            "y": -1.0
+                         },
+                        "xy2": {
+                            "x": 0.50,
+                            "y": 1.0
+                        }
+                    }
+                }
+            },
+            "land1": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "land_material"
+                },
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": -25.0,
+                            "y": 0.0,
+                            "z": 80.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 8,
+                            "y": 4,
+                            "z": 12
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "land"
+                    ]
+                }
+            },
+            "land2": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "land_material"
+                },
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": -180,
+                            "y": 0.0,
+                            "z": -30.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 8,
+                            "y": 10,
+                            "z": 4
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "land"
+                    ]
+                }
+            },
+            "land3": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "land_material"
+                },
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": -210.0,
+                            "y": 0.0,
+                            "z": 40.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 5,
+                            "y": 30,
+                            "z": 8
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "land"
+                    ]
+                }
+            },
+            "land4": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "land_material"
+                },
+                "transforms": [
+                    {
+                        "type": "translate",
+                        "amount": {
+                            "x": 70.0,
+                            "y": 0.0,
+                            "z": -80.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 20,
+                            "y": 20,
+                            "z": 6
+                        }
+                    }
+                ],
+                "children": {
+                    "nodesList": [
+                        "land"
+                    ]
+                }
+            },
+            "land": {
+                "type": "node",
+                "materialref": {
+                    "materialId": "land_material"
+                },
+                "transforms": [
+                    {
+                        "type": "rotate",
+                        "amount": {
+                            "x": -90.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    {
+                        "type": "scale",
+                        "amount": {
+                            "x": 8,
+                            "y": 4,
+                            "z": 2
+                        }
+                    }
+                ],
+                "children": {
+                    "nurbsPrim": {
+                        "type": "nurbs",
+                        "degree_u": 3,
+                        "degree_v": 3,
+                        "parts_u": 24,
+                        "parts_v": 24,
+                        "controlpoints": [
+                            {"x": -0.5, "y": 0, "z": 0},
+                            {"x": -1, "y": 0.5, "z": 0},
+                            {"x": -1, "y": 1, "z": 0},
+                            {"x": -0.5, "y": 2, "z": 0},
+
+                            {"x": -0.4, "y": 0, "z": 0.0},
+                            {"x": -0.9, "y": 0.5, "z": 0.0},
+                            {"x": -0.9, "y": 1, "z": 2.2},
+                            {"x": -0.4, "y": 2, "z": 0.0},
+
+                            {"x": 0.4, "y": 0, "z": 0.0},
+                            {"x": 0.9, "y": 0.5, "z": 0.0},
+                            {"x": 0.9, "y": 1, "z": 3.2},
+                            {"x": 0.4, "y": 2, "z": 0.0},
+
+                            {"x": 0.5, "y": 0, "z": 0},
+                            {"x": 1.0, "y": 0.5, "z": 0},
+                            {"x": 1, "y": 1, "z": 0},
+                            {"x": 0.5, "y": 2, "z": 0}
+                        ]
+                    }
+                }
+            }
+        }  
+    }
+}

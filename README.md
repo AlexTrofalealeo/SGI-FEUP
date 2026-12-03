@@ -17,7 +17,7 @@ The projects focus on building interactive 3D graphics applications in the brows
 
 ## Projects
 
-### [TP1 - ThreeJS Basics](tp1)
+### [TP1 - ThreeJS Basics](tp1) _(Grade: 18.3/20)_
 
 **Introductory Application in Three.js**
 
@@ -36,7 +36,7 @@ This first assignment introduces the fundamentals of Three.js by building an int
 
 ---
 
-### [TP2 - Scene Parser & JSON-driven Rendering](tp2)
+### [TP2 - Scene Parser & JSON-driven Rendering](tp2) _(Grade: 19.7/20)_
 
 **JSON-based Scene Description and Rendering Engine**
 
@@ -62,7 +62,7 @@ This project implements a complete parser-driven rendering pipeline. A custom JS
 
 ---
 
-### [TP3 - 3D Hot Air Balloon Racing Game](tp3)
+### [TP3 - 3D Hot Air Balloon Racing Game](tp3) _(Grade: 19.3/20)_
 
 **Interactive 3D Game with YASF Scene Description**
 
